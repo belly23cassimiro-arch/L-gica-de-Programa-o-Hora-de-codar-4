@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>isa</title>
+</head>
+<body>
+   
+    <script>
+        var estudantes = [];
+        var nome;
+        var continuar = true;
+        var limites = ["PARE", "pare", "Pare", "stop"];
+        do {
+            nome = prompt("Digite o nome do estudantes ( ou digite 'PARE' para encerrar):");
+            var nome_caixa_alta = nome.toUpperCase();
+            alert("O nome digitado foi: " + nome_caixa_alta);
+                if(limites.includes(nome_caixa_alta)) {                  
+                  continuar = false;
+                } else {
+                if (nome == "") {
+                    alert("Nome invalido. tente novamente.");
+                } else {
+                    estudantes.push(nome);
+                }
+                }
+                } while (continuar);
+                alert("Quantidade de estudantes cadastrados: " + estudantes.length);
+                alert("Lista de estudantes:\n" + estudantes.join("\n"));
+        
+    
+
+
+    </script>
+    
+</body>
+</html>

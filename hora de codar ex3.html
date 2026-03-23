@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>isa</title>
+</head>
+<body>
+    <script>
+        /*3.Vamos criar uma lista de compras.
+Crie uma array de frutas, exiba-a ao usuário e, em seguida, peça ao usuário para digitar o nome de uma das frutas.
+Caso a fruta esteja no array, remova-a e exiba a mensagem "Fruta foi retirada da lista".
+Peça novamente para o usuário digitar o nome de uma fruta para ser removida.
+Sempre que o usuário procurar por uma fruta que não está no array exiba a mensagem "Fruta indisponível no nosso mercado".
+Quando o array não possuir mais itens dentro de si, escreva "Lista de compras finalizada".
+*/
+        var frutas = ["maça", "banana", "laranja", "uva", "melancia", "mamão", "abacate", "morango", "pessego", "kiwi", "manga"];
+        while (frutas.length != 0){
+            console.table(frutas);
+             var frutaUsuario = prompt("Digite a fruta que voce quer retirar");
+            frutaUsuario = frutaUsuario.toLowerCase();
+            if (frutas.includes(frutaUsuario)){
+                frutas.splice(frutas.indexOf(frutaUsuario), 1);
+                console.log("Fruta foi retirada da lista");
+            } else {
+                console.log("Fruta indisponível no nosso mercado");
+            }
+            }
+            console.log("Lista de compras finalizada");
+
+
+    </script>
+    
+</body>
+</html>
